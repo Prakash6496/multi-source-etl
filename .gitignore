@@ -1,0 +1,3 @@
+etl_pipeline.log
+__pycache__/
+*.pyc
